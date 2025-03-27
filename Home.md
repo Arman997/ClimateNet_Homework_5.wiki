@@ -1,0 +1,22 @@
+# Welcome to the ClimateNet_Homework_5 wiki!
+
+In this Wiki, we will explore how to run **two different websites** on a single server using **Gunicorn** and **Nginx**.  
+This will include step-by-step instructions on how to set up and configure these tools.and what other improvements can be added to make it more functional.
+
+## What You Will Learn:
+- Setting up Gunicorn to run your Python Flask applications
+- Configuring Nginx to serve multiple websites on the same server
+- Ensuring smooth interaction between Flask, Gunicorn, and Nginx
+
+Feel free to explore the following sections to get started:
+
+1. [Setting up Gunicorn](#)
+2. [Configuring Nginx](#)
+3. [Deploying the Flask Applications](#)
+4. [Troubleshooting](#)
+
+## Project Overview
+This project consists of two different web applications hosted on a single server.  
+We use **Flask** for the backend, **Gunicorn** as the WSGI server, and **Nginx** as the reverse proxy.
+
+Let's walk through how to configure everything to run smoothly.
