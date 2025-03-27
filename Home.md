@@ -10,6 +10,8 @@ This will include step-by-step instructions on how to set up and configure these
 
 Feel free to explore the following sections to get started:
 
+- **Gunicorn**
+
 1. [Setting Up Gunicorn for Two Applications](https://github.com/Arman997/ClimateNet_Homework_5/wiki/Gunicorn#how-to-create-a-gunicorn-configuration-file-for-running-two-different-sites-on-the-same-server)
 2. [Parsing Configuration File Lines: An Example](https://github.com/Arman997/ClimateNet_Homework_5/wiki/Gunicorn#parsing-configuration-file-lines)
 3. [Improvements and Additions: What Can Be Enhanced?](https://github.com/Arman997/ClimateNet_Homework_5/wiki/Gunicorn#what-can-be-improved-and-added)
