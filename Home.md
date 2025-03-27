@@ -10,7 +10,7 @@ This will include step-by-step instructions on how to set up and configure these
 
 Feel free to explore the following sections to get started:
 
-1. [Setting up Gunicorn](#)
+1. [Setting up Gunicorn](https://github.com/Arman997/ClimateNet_Homework_5/wiki/Gunicorn#how-to-create-a-gunicorn-configuration-file-for-running-two-different-sites-on-the-same-server)
 2. [Configuring Nginx](#)
 3. [Deploying the Flask Applications](#)
 4. [Troubleshooting](#)
